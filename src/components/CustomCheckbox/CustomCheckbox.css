@@ -1,0 +1,45 @@
+.custom-checkbox-wrapper {
+  position: relative;
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.custom-checkbox-input {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+  margin: 0;
+}
+
+.custom-checkbox-custom {
+  width: 20px;
+  height: 20px;
+  border: 1px solid #E7E7F5;
+  border-radius: 4px;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+.custom-checkbox-input:checked + .custom-checkbox-custom {
+  background-color: #1B3ED7;
+  border-color: #1B3ED7;
+}
+
+.custom-checkbox-tick {
+  width: 12px;
+  height: 12px;
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+
+.custom-checkbox-input:checked + .custom-checkbox-custom .custom-checkbox-tick {
+  opacity: 1;
+}
+

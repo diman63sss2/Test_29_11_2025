@@ -1,0 +1,87 @@
+.offer-card-mobile {
+  display: none;
+}
+
+@media (max-width: 1280px) {
+  .offer-card-mobile {
+    display: block;
+    background: white;
+    border-radius: 12px;
+    padding: 16px;
+    margin-bottom: 12px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+  }
+
+  .offer-card-mobile-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+
+  .offer-card-mobile-title {
+    flex: 1;
+    font-size: 16px;
+    font-weight: 600;
+    color: #333;
+  }
+
+  .offer-card-mobile-arrow {
+    width: 16px;
+    height: 16px;
+    transition: transform 0.2s ease-in-out;
+    flex-shrink: 0;
+  }
+
+  .offer-card-mobile-arrow.expanded {
+    transform: rotate(180deg);
+  }
+
+  .offer-card-mobile-content {
+    margin-top: 16px;
+    padding-top: 16px;
+    border-top: 1px solid #e0e0e0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .offer-card-mobile-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+  }
+
+  .offer-card-mobile-row > span:first-child {
+    color: #666;
+  }
+
+  .offer-card-mobile-row > span:last-child {
+    color: #333;
+    font-weight: 500;
+  }
+
+  .offer-card-mobile-platforms {
+    display: flex;
+    gap: 8px;
+  }
+
+  .offer-card-mobile-platform {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: 600;
+    font-size: 14px;
+  }
+
+  .offer-card-mobile-status {
+    font-weight: 600;
+  }
+}
+
